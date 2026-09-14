@@ -36,9 +36,9 @@
             padding: 25px;
             border-radius: 10px;
 
-            /* Flexbox */
             display: flex;
             flex-wrap: wrap;
+            justify-content: center;
         }
 
         article {
@@ -53,11 +53,11 @@
             gap: 16px;
             padding: 16px;
 
-            /* Tamanho dos cards */
             flex: 1 1 25%;
 
-            /* Evita que o padding aumente demais o card */
             box-sizing: border-box;
+            background-color: #ffffff;
+            border-radius: 10px;
         }
 
         article img {
@@ -101,6 +101,11 @@
             color: white;
         }
 
+        button.clicado {
+            background-color: #3b5d2a;
+            color: white;
+        }
+
         footer {
             background-color: #5c7f3a;
             color: white;
@@ -109,6 +114,7 @@
         }
 
         /* Responsividade */
+
         @media (max-width: 700px) {
 
             article {
@@ -146,8 +152,8 @@
         <article>
 
             <img
-                src="https://lh3.googleusercontent.com/gg-dl/AAQ_wbHSOe3IhalSLRvc9u376jYtuHD0oJr7Rj7LUAzJdJ0PcYW3v1m863NJ-qw16IS8-PBDbvgZPlSmLcm6RjcbldiyeLuTbcaupJL3H1VMT0YgHNQdTjlNQyjQ--VJl_L8radxpNo3iOSX02dNv1Z9gUnr3W-TcDHNpY0lK2ieG0lKUTu6Lg=s1024-rj"
-                alt="Dinossauros">
+                src="https://images.unsplash.com/photo-1559715541-5daf8a0296d0?auto=format&fit=crop&w=800&q=80"
+                alt="Dinossauro">
 
             <div>
 
@@ -171,11 +177,11 @@
                     Triássico, Jurássico e Cretáceo.
                 </p>
 
-                <button>
+                <button onclick="curtir(this)">
                     ❤️ <span>0</span>
                 </button>
 
-                <button>
+                <button onclick="curtir(this)">
                     👍 <span>0</span>
                 </button>
 
@@ -189,7 +195,7 @@
         <article>
 
             <img
-                src="https://images.unsplash.com/photo-1559715541-5daf8a0296d0?auto=format&fit=crop&w=800&q=80"
+                src="https://images.unsplash.com/photo-1606856110008-4f7c6f6f5b3e?auto=format&fit=crop&w=800&q=80"
                 alt="Dinossauro do período Triássico">
 
             <div>
@@ -220,11 +226,11 @@
                     por mudanças ambientais e intensa atividade vulcânica.
                 </p>
 
-                <button>
+                <button onclick="curtir(this)">
                     ❤️ <span>0</span>
                 </button>
 
-                <button>
+                <button onclick="curtir(this)">
                     👍 <span>0</span>
                 </button>
 
@@ -238,7 +244,7 @@
         <article>
 
             <img
-                src="https://images.unsplash.com/photo-1606856110008-4f7c6f6f5b3e?auto=format&fit=crop&w=800&q=80"
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
                 alt="Dinossauro do período Jurássico">
 
             <div>
@@ -269,11 +275,11 @@
                     Também surgiram as primeiras aves, descendentes de pequenos dinossauros.
                 </p>
 
-                <button>
+                <button onclick="curtir(this)">
                     ❤️ <span>0</span>
                 </button>
 
-                <button>
+                <button onclick="curtir(this)">
                     👍 <span>0</span>
                 </button>
 
@@ -287,7 +293,7 @@
         <article>
 
             <img
-                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80"
+                src="https://images.unsplash.com/photo-1559715541-5daf8a0296d0?auto=format&fit=crop&w=800&q=80"
                 alt="Dinossauro do período Cretáceo">
 
             <div>
@@ -306,3 +312,134 @@
                 <p>
                     Nessa época surgiram alguns dos dinossauros mais conhecidos,
                     como o Tiranossauro Rex, Tricerátops e Velociraptor.
+                </p>
+
+                <p>
+                    As plantas com flores se espalharam e passaram a fazer parte
+                    de muitos ambientes. Os continentes também continuaram se afastando.
+                </p>
+
+                <p>
+                    O período terminou há aproximadamente 66 milhões de anos,
+                    quando ocorreu uma grande extinção que eliminou os dinossauros
+                    não aviários.
+                </p>
+
+                <button onclick="curtir(this)">
+                    ❤️ <span>0</span>
+                </button>
+
+                <button onclick="curtir(this)">
+                    👍 <span>0</span>
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- POST 5 -->
+
+        <article>
+
+            <img
+                src="https://images.unsplash.com/photo-1560986752-2e31d9507413?auto=format&fit=crop&w=800&q=80"
+                alt="Fóssil de dinossauro">
+
+            <div>
+
+                <h2>Como sabemos que os dinossauros existiram?</h2>
+
+                <p>
+                    <strong>Por: Yasmim</strong>
+                </p>
+
+                <p>
+                    Grande parte do que sabemos sobre os dinossauros vem dos fósseis.
+                    Eles são restos ou vestígios de seres vivos preservados durante
+                    milhões de anos.
+                </p>
+
+                <p>
+                    Ossos, dentes, pegadas e até marcas de pele podem ser encontrados
+                    em diferentes partes do mundo.
+                </p>
+
+                <p>
+                    Os paleontólogos estudam esses fósseis para descobrir como os
+                    dinossauros viviam, o que comiam, como se movimentavam e como
+                    eram seus ambientes.
+                </p>
+
+                <button onclick="curtir(this)">
+                    ❤️ <span>0</span>
+                </button>
+
+                <button onclick="curtir(this)">
+                    👍 <span>0</span>
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- POST 6 -->
+
+        <article>
+
+            <img
+                src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=80"
+                alt="Dinossauro predador">
+
+            <div>
+
+                <h2>Os maiores predadores da Era Mesozoica</h2>
+
+                <p>
+                    <strong>Por: Yasmim</strong>
+                </p>
+
+                <p>
+                    Alguns dinossauros carnívoros ficaram famosos por seu tamanho,
+                    força e dentes afiados.
+                </p>
+
+                <p>
+                    O Tiranossauro Rex, por exemplo, viveu no final do Cretáceo e
+                    possuía uma enorme cabeça e mandíbulas muito poderosas.
+                </p>
+
+                <p>
+                    Outros predadores, como o Alossauro e o Espinossauro, também
+                    foram importantes representantes dos grandes dinossauros carnívoros.
+                </p>
+
+                <p>
+                    Esses animais ocupavam posições importantes nas cadeias alimentares
+                    dos ecossistemas pré-históricos.
+                </p>
+
+                <button onclick="curtir(this)">
+                    ❤️ <span>0</span>
+                </button>
+
+                <button onclick="curtir(this)">
+                    👍 <span>0</span>
+                </button>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            🦕 Reino dos Gigantes — Blog sobre Dinossauros
+        </p>
+
+        <p>
+            Criado por Y
